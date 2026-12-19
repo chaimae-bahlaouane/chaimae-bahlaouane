@@ -14,7 +14,7 @@ I'm a 5th-year engineering student looking for a **PFE / internship** in Artific
 | [**Maintenance Analytics**](https://github.com/SalaheddinE-ai/MaintenanceApp) | Full-stack maintenance management platform with equipment, interventions and an MTTR analytics dashboard | Spring Boot · Thymeleaf · PostgreSQL · Chart.js |
 | **Smart Expense Management** | Multi-role expense-claim approval workflow with document management | PHP · MySQL · Bootstrap |
 | [**Movies App**](https://github.com/ch2004-eng/BAHLAOUANEChaimae_Projets) | Android movie discovery app with offline caching and chat | Java · TMDb API · Room · MVVM |
-| [**Portfolio**](https://github.com/ch2004-eng/MonPortFolio) | Personal multi-page showcase website | HTML · CSS |
+| [**Portfolio**](https://lucky-queijadas-834c9c.netlify.app/) | Personal Data & AI portfolio — projects, experience, certifications | HTML · CSS · JavaScript |
 
 > More projects (CRM JavaFX, Medical IoT, Sanaye3i, TANJI Interventions) are being published.
 
